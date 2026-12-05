@@ -1,0 +1,8 @@
+[project]
+name = "seasons"
+version = "0.1.0"
+description = "A pixel-art valley that drifts through the four seasons, rendered live in the terminal."
+readme = "README.md"
+requires-python = ">=3.10"
+# numpy does the per-pixel work; pure Python cannot repaint a full terminal 30 times a second.
+dependencies = ["numpy>=2.0"]
